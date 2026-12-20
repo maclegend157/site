@@ -272,6 +272,16 @@ footer.site { border-top: 1px solid var(--steel); }
 footer.site .wrap { padding-block: 40px 52px; display: grid; gap: 22px; }
 footer .big { font-family: var(--caps); font-weight: 900; text-transform: uppercase; font-size: clamp(3rem, 1rem + 10vw, 10rem); line-height: 0.82; color: var(--char); overflow-wrap: anywhere; }
 footer .row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; font-size: var(--t-s); color: var(--ash); }
+
+/* funnel update: gold accent shared with the audit, six-rung ladder */
+:root { --gold: #c8a46a; }
+.kicker { color: var(--gold); }
+.ladder.six { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.rung.hot { border-color: var(--gold); box-shadow: inset 0 3px 0 var(--gold); }
+.rung.hot .spots { color: var(--gold); }
+.price .strike { text-decoration-color: var(--gold); }
+@media (max-width: 980px) { .ladder.six { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .ladder.six { grid-template-columns: minmax(0, 1fr); } }
 </style>
 </head>
 <body>
@@ -282,10 +292,10 @@ footer .row { display: flex; flex-wrap: wrap; justify-content: space-between; ga
     <a class="brand" href="#top" aria-label="Legendary Dating, home"><span class="caps">Legendary Dating</span><span class="it">by Mac Legend</span></a>
     <nav aria-label="Main">
       <a class="nl" href="#method">The Method</a>
-      <a class="nl" href="#weekend">The Weekend</a>
+      <a class="nl" href="#audit">The Audit</a>
       <a class="nl" href="#about">About Mac</a>
       <a class="nl" href="#programs">Programs</a>
-      <a class="btn btn-solid" href="#apply">Apply</a>
+      <a class="btn btn-solid" href="https://audit.legendarydatingsd.com">Take The Audit</a>
     </nav>
   </div>
 </header>
@@ -297,17 +307,17 @@ footer .row { display: flex; flex-wrap: wrap; justify-content: space-between; ga
       <div>
         <p class="kicker">Private dating coaching for men &nbsp;/&nbsp; San Diego</p>
         <h1 class="caps">
-          Friday night.
-          <span class="line2">Another night alone.</span>
-          <span class="it">You weren't built for this...</span>
+          Friday Night.
+          <span class="line2">Another Night Alone.</span>
+          <span class="it">You Weren't Built For This...</span>
         </h1>
         <div class="hero-sub">
           <p>You come home to an empty place. You scroll. You match with women you don't want and get ignored by the ones you do.</p>
           <p><b>Tonight, she's out with some guy who isn't you. How many more Fridays can you afford to lose?</b></p>
         </div>
         <div class="hero-cta">
-          <a class="btn btn-solid" href="#apply">Apply now <span class="arrow">&rarr;</span></a>
-          <a class="btn btn-line" href="#method">How it works</a>
+          <a class="btn btn-solid" href="https://audit.legendarydatingsd.com">Find My Weakest Link · $27 <span class="arrow">&rarr;</span></a>
+          <a class="btn btn-line" href="#method">How It Works</a>
         </div>
       </div>
       <figure class="ph color">
@@ -324,7 +334,7 @@ footer .row { display: flex; flex-wrap: wrap; justify-content: space-between; ga
     <div class="wrap">
       <div class="sec-head">
         <p class="kicker">Be honest with yourself</p>
-        <h2 id="pain-h" class="caps">Does any of this <span class="it">sound like you?</span></h2>
+        <h2 id="pain-h" class="caps">Does Any Of This <span class="it">Sound Like You?</span></h2>
       </div>
       <ul class="pain">
         <li>It's 1 AM. You're in bed watching other people's couple stories, swearing next month will be different. <b>You've been saying "next month" for two years.</b></li>
@@ -351,15 +361,15 @@ footer .row { display: flex; flex-wrap: wrap; justify-content: space-between; ga
     <div class="wrap split">
       <div class="bridge-copy">
       <p class="kicker">Here's the good news...</p>
-      <h2 id="bridge-h" class="caps"><span style="display:block">None of it is permanent...</span><span style="display:block" aria-hidden="true">&nbsp;</span><span style="display:block">And it's not too late...</span></h2>
+      <h2 id="bridge-h" class="caps"><span style="display:block">None Of It Is Permanent...</span><span style="display:block" aria-hidden="true">&nbsp;</span><span style="display:block">And It's Not Too Late...</span></h2>
       <p>The guys you envy, the ones who walk into a room and leave with her number, weren't born that way. Somebody showed them.</p>
       <p>This is where you learn it, in real places, with real women, and with someone in your corner who won't let you quit until you succeed.</p>
       <div class="hero-cta" style="margin-top:10px">
-        <a class="btn btn-solid" href="#apply">I'm ready to fix this <span class="arrow">&rarr;</span></a>
-        <a class="btn btn-line" href="#method">Show me how</a>
+        <a class="btn btn-solid" href="https://audit.legendarydatingsd.com">I'm Ready To Fix This <span class="arrow">&rarr;</span></a>
+        <a class="btn btn-line" href="#method">Show Me How</a>
       </div>
       </div>
-      <figure class="ph color"><img src="rave.jpg" alt="Mac with friends at a music festival at night" loading="lazy" width="1024" height="1536"><figcaption>Festival season</figcaption></figure>
+      <figure class="ph color"><img src="rave.jpg" alt="Mac with friends at a music festival at night" loading="lazy" width="1024" height="1536"><figcaption>Festival Season</figcaption></figure>
     </div>
   </section>
 
@@ -368,7 +378,7 @@ footer .row { display: flex; flex-wrap: wrap; justify-content: space-between; ga
     <div class="wrap">
       <div class="sec-head">
         <p class="kicker">The method</p>
-        <h2 id="method-h" class="caps">I teach men how to become the man <span class="it">women actually want.</span></h2>
+        <h2 id="method-h" class="caps">I Teach Men How To Become The Man <span class="it">Women Actually Want.</span></h2>
       </div>
       <ul class="rebuild">
         <li><span>Rebuild</span>How you look</li>
@@ -381,7 +391,7 @@ footer .row { display: flex; flex-wrap: wrap; justify-content: space-between; ga
       </ul>
 
       <div class="pillars-head">
-        <h3>Five pillars.</h3>
+        <h3>Five Pillars.</h3>
         <p>We work all five, or we don't work.</p>
       </div>
       <div class="pillars">
@@ -419,45 +429,37 @@ footer .row { display: flex; flex-wrap: wrap; justify-content: space-between; ga
     <div class="wrap">
       <div class="sec-head">
         <p class="kicker">The other side</p>
-        <h2 id="other-h" class="caps">This is what it looks like <span class="it">when it's handled.</span></h2>
+        <h2 id="other-h" class="caps">This Is What It Looks Like <span class="it">When It's Handled.</span></h2>
       </div>
-      <figure class="ph color wide"><img src="skyline.jpg" alt="Mac with friends on a rooftop at golden hour" loading="lazy" width="1600" height="947"><figcaption>Rooftop, golden hour</figcaption></figure>
+      <figure class="ph color wide"><img src="skyline.jpg" alt="Mac with friends on a rooftop at golden hour" loading="lazy" width="1600" height="947"><figcaption>Rooftop, Golden Hour</figcaption></figure>
       <div class="other-foot">
         <p>A full calendar. Friends who want you there. Women who are glad you walked over. <b>None of this is luck. It's a skill, and I'll teach it to you.</b></p>
-        <a class="btn btn-solid" href="#apply">I want this <span class="arrow">&rarr;</span></a>
+        <a class="btn btn-solid" href="https://audit.legendarydatingsd.com">I Want This <span class="arrow">&rarr;</span></a>
       </div>
     </div>
   </section>
 
-  <!-- WEEKEND -->
-  <section class="sec" id="weekend" aria-labelledby="wk-h">
+  <!-- AUDIT (start here) -->
+  <section class="sec" id="audit" aria-labelledby="au-h">
     <div class="wrap wk">
       <div class="wk-copy">
-        <p class="kicker">In person / The Weekend</p>
-        <h2 id="wk-h" class="caps">Fly in Friday. <span class="it">Leave a different man on Sunday.</span></h2>
-        <p>Two nights in my neighborhood with a small group of 8 men, me, and another coach. You'll do the thing you've been avoiding, with a coach close enough to help and far enough to stay out of it, and seven other guys pushing you forward.</p>
-        <figure class="ph"><img src="view.jpg" alt="Downtown San Diego at night from Mac's high-rise" loading="lazy"><figcaption>The view from my place, East Village</figcaption></figure>
+        <p class="kicker">Start Here / The Weakest Link Audit</p>
+        <h2 id="au-h" class="caps">Find Your Weakest Link. <span class="it">Fix That First.</span></h2>
+        <p>Your dating life is a chain of 12 links, from your mindset and your photos to the first date and keeping her. It's only as strong as the weakest one. The audit finds yours in about 15 minutes and hands you the exact plan to fix it.</p>
+        <p><b>$27. Every program I run starts here, so before we ever talk, we both know exactly where you stand.</b></p>
+        <div class="hero-cta" style="margin-top:6px">
+          <a class="btn btn-solid" href="https://audit.legendarydatingsd.com">Find My Weakest Link · $27 <span class="arrow">&rarr;</span></a>
+        </div>
       </div>
-      <div class="sched" role="group" aria-label="Sample weekend schedule">
+      <div class="sched" role="group" aria-label="What you get in the audit">
         <div class="day">
-          <h3>Friday</h3>
+          <h3>What You Get</h3>
           <ol>
-            <li><time>6:00</time><div><strong>Fit check, East Village</strong><span>Clothes, posture, and how you walk into a room.</span></div></li>
-            <li><time>7:30</time><div><strong>Dinner, Little Italy</strong><span>Conversation reps at the bar before the food comes.</span></div></li>
-            <li><time>9:30</time><div><strong>Out in the Gaslamp</strong><span>First approaches with live feedback.</span></div></li>
-          </ol>
-        </div>
-        <div class="day">
-          <h3>Saturday</h3>
-          <ol>
-            <li><time>2:00</time><div><strong>Daytime, Seaport Village</strong><span>Lower pressure, more reps, more confidence.</span></div></li>
-            <li><time>8:00</time><div><strong>Night two, you lead</strong><span>You run the night. We step back.</span></div></li>
-          </ol>
-        </div>
-        <div class="day">
-          <h3>Sunday</h3>
-          <ol>
-            <li><time>10:00</time><div><strong>Debrief over breakfast</strong><span>What worked, what didn't, and your next 30 days.</span></div></li>
+            <li><time>01</time><div><strong>Your Score On All 12 Links</strong><span>Rate yourself link by link across the five pillars and watch your chain light up.</span></div></li>
+            <li><time>02</time><div><strong>Your Weakest Link, Found</strong><span>The one link holding the rest back, plus your next two, in the order to fix them.</span></div></li>
+            <li><time>03</time><div><strong>Your Game Plan</strong><span>For every link: the steps, what to buy, where to go and exactly what to say.</span></div></li>
+            <li><time>04</time><div><strong>Your 30-Day Fix</strong><span>One small step a day on your weakest link, tracked so you actually do it.</span></div></li>
+            <li><time>05</time><div><strong>A Free Call With Me</strong><span>Bring your results and we'll go over them together.</span></div></li>
           </ol>
         </div>
       </div>
@@ -469,7 +471,7 @@ footer .row { display: flex; flex-wrap: wrap; justify-content: space-between; ga
     <div class="wrap about">
       <div class="about-photos">
         <figure class="ph"><img src="podcast.jpg" alt="Mac Legend speaking on a podcast" loading="lazy" style="object-position:50% 30%"></figure>
-        <figure class="ph"><img src="family.jpg" alt="Mac with his mom, his sister and his dog at sunset" loading="lazy"><figcaption>With my mom and sister</figcaption></figure>
+        <figure class="ph"><img src="family.jpg" alt="Mac with his mom, his sister and his dog at sunset" loading="lazy"><figcaption>With My Mom And Sister</figcaption></figure>
       </div>
       <div class="about-copy">
         <p class="kicker">About</p>
@@ -484,72 +486,89 @@ footer .row { display: flex; flex-wrap: wrap; justify-content: space-between; ga
     </div>
   </section>
 
-  <!-- PROGRAMS (prices live here, at the bottom) -->
+  <!-- PROGRAMS (same ladder as the audit) -->
   <section class="sec" id="programs" aria-labelledby="ladder-h">
     <div class="wrap">
       <div class="sec-head">
         <p class="kicker">Programs</p>
-        <h2 id="ladder-h" class="caps">It's time to get serious. <span class="it" style="display:block;margin-top:0.15em">Choose your level of commitment.</span></h2>
+        <h2 id="ladder-h" class="caps">How Much Accountability <span class="it" style="display:block;margin-top:0.15em">Do You Need?</span></h2>
       </div>
-      <div class="ladder">
+      <div class="ladder six">
         <article class="rung">
-          <div class="step"><span>Online</span><span>Monthly</span></div>
-          <h3>Private Group Chat</h3>
+          <div class="step"><span>Start Here</span><span>One Time</span></div>
+          <h3>The Audit</h3>
+          <div class="price"><span class="big">$27</span><span class="sub">Your weakest link and the plan to fix it</span></div>
+          <ul>
+            <li>Your score on all 12 links</li>
+            <li>Your game plan: what to do, buy, say and where to go</li>
+            <li>Your 30-Day Fix</li>
+            <li>A free call with me</li>
+          </ul>
+          <a class="btn btn-solid" href="https://audit.legendarydatingsd.com">Take The Audit</a>
+        </article>
+        <article class="rung">
+          <div class="step"><span>Group</span><span>Monthly</span></div>
+          <h3>Mastermind</h3>
           <div class="price"><span class="big">$197<small> /month</small></span><span class="sub">Cancel anytime</span></div>
           <ul>
-            <li>Direct access to me in a private group chat</li>
-            <li>Weekly group coaching calls. Ask anything.</li>
-            <li>Direct access to vetted coaches and men who are veterans in the field</li>
-            <li>Send your texts, profiles and situations for honest feedback</li>
-            <li>Ask anything before and after your dates</li>
-            <li>A room full of men working on the same thing</li>
+            <li>Weekly group call with me and a group chat</li>
+            <li>Hot seat: your texts and profile fixed live</li>
+            <li>Weekly field assignment, scoreboard and an accountability partner</li>
           </ul>
-          <a class="btn btn-solid" href="https://buy.stripe.com/4gM8wIf7m1Cs3tn9QzcIE00" rel="noopener">Join now</a>
+          <a class="btn btn-line" href="https://buy.stripe.com/4gM8wIf7m1Cs3tn9QzcIE00" rel="noopener">Join The Mastermind</a>
+        </article>
+        <article class="rung hot">
+          <div class="step"><span>One-On-One</span><span>90 Days</span></div>
+          <h3>90-Day One-On-One</h3>
+          <div class="price"><span class="strike" aria-label="Regular price $9,997">$9,997</span><span class="big">$4,997</span><span class="spots">New Year's Offer · Next 3 Spots</span></div>
+          <p class="includes">Everything in the Mastermind, for life, plus:</p>
+          <ul>
+            <li>13 weekly one-on-one calls, covering every link</li>
+            <li>Text me directly</li>
+            <li>Dating photos in 24 hours, no photoshoot</li>
+            <li>Profile, Instagram, style and grooming rebuilt</li>
+            <li>A game plan before every date</li>
+          </ul>
+          <a class="btn btn-solid" href="https://buy.stripe.com/5kQ7sEe3idla8NH9QzcIE02" rel="noopener">Claim A Spot</a>
         </article>
         <article class="rung">
-          <div class="step"><span>In person</span><span>One weekend</span></div>
-          <h3>The Weekend</h3>
-          <div class="price"><span class="big">$2,997</span><span class="sub">In person, downtown San Diego. Group of 8 men.</span></div>
-          <p class="includes">Everything in the Group Chat, plus:</p>
-          <ul>
-            <li>A small group of 8 men, two coaches</li>
-            <li>Two coached nights out with me and another coach</li>
-            <li>Gaslamp, Little Italy and East Village</li>
-            <li>Style and first-impression session</li>
-            <li>Sunday debrief and a 30-day plan</li>
-          </ul>
-          <a class="btn btn-line" href="#apply" data-tier="The Weekend">Book a weekend</a>
-        </article>
-        <article class="rung">
-          <div class="step"><span>One-on-one</span><span>90 days</span></div>
-          <h3>90-Day One-on-One</h3>
-          <div class="price"><span class="strike" aria-label="Regular price $9,997">$9,997</span><span class="big">$4,997</span><span class="spots">Next 3 spots only</span></div>
-          <div class="seats" aria-label="Next three spots"><i></i><i></i><i></i><span>Next 3 spots</span></div>
-          <p class="includes">Everything in The Weekend, plus:</p>
-          <ul>
-            <li>Weekly one-on-one calls</li>
-            <li>Direct text access to me</li>
-            <li>Full AI dating profile overhaul, no photoshoot needed</li>
-            <li>A written goal and a plan to hit it</li>
-          </ul>
-          <a class="btn btn-solid" href="#apply" data-tier="90-Day One-on-One">Claim a spot</a>
-        </article>
-        <article class="rung top">
-          <div class="step"><span>Invitation only</span><span>1 year</span></div>
-          <h3>Prodigy Program</h3>
-          <div class="price"><span class="big">$100,000</span><span class="sub">By application only</span></div>
+          <div class="step"><span>Coaching + Matchmaking</span><span>6 Months</span></div>
+          <h3>6-Month Intensive</h3>
+          <div class="price"><span class="big">$50,000</span><span class="sub">Paid in full</span></div>
           <p class="includes">Everything in the 90-Day, plus:</p>
           <ul>
-            <li>A full year of intensive one-on-one</li>
-            <li>All five pillars, every week</li>
-            <li>In-person immersion in San Diego</li>
-            <li>Maximum 3 men at a time</li>
+            <li>One hand-picked intro a month to your ideal type</li>
+            <li>Date Drop-Ins: I'm there on your date, incognito</li>
+            <li>Practice dates, my friend groups and quarterly mixers</li>
+            <li>Free coaching until you hit your goal</li>
           </ul>
-          <p class="qual">If that number just ended this for you, good. It saved us both time.</p>
-          <a class="btn" href="#apply" data-tier="Prodigy Program">Apply for Prodigy</a>
+          <a class="btn btn-line" href="https://cal.com/maclegend/free-call" rel="noopener">Apply</a>
+        </article>
+        <article class="rung">
+          <div class="step"><span>Invite Only</span><span>1 Year</span></div>
+          <h3>1-Year Intensive</h3>
+          <div class="price"><span class="big">$100,000</span><span class="sub">By invitation</span></div>
+          <p class="includes">Everything in the 6-Month, plus:</p>
+          <ul>
+            <li>A full year with me, in person</li>
+            <li>12 hand-picked intros</li>
+            <li>Wingman nights and my events</li>
+          </ul>
+          <a class="btn btn-line" href="https://cal.com/maclegend/free-call" rel="noopener">Apply</a>
+        </article>
+        <article class="rung top">
+          <div class="step"><span>Invite Only</span><span>1 Year</span></div>
+          <h3>I Live With You</h3>
+          <div class="price"><span class="big">$1,000,000</span><span class="sub">By invitation</span></div>
+          <ul>
+            <li>I move in for a year</li>
+            <li>Every program, every day</li>
+          </ul>
+          <p class="qual">If that number just ended this for you, good. Start with the audit.</p>
+          <a class="btn" href="https://cal.com/maclegend/free-call" rel="noopener">Apply</a>
         </article>
       </div>
-      <p class="ladder-note">Not sure which one fits? Apply anyway and pick "Not sure yet." I'll tell you which one I'd do if I were you.</p>
+      <p class="ladder-note"><a href="programs.html" style="color:var(--bone);text-underline-offset:3px">Compare every program side by side &rarr;</a> &nbsp; Not sure which one fits? Take the audit. Your results tell us both.</p>
     </div>
   </section>
 
@@ -558,70 +577,39 @@ footer .row { display: flex; flex-wrap: wrap; justify-content: space-between; ga
     <div class="wrap">
       <div class="sec-head">
         <p class="kicker">Questions</p>
-        <h2 id="faq-h" class="caps">Before you apply</h2>
+        <h2 id="faq-h" class="caps">Before You Start</h2>
       </div>
       <div class="faq-split">
       <div class="faq">
-        <details><summary>Is this pickup-artist stuff?</summary><p>No. I don't believe in PUA tactics. This is efficient game that gets you RESULTS for minimal effort, the highest ROI you can get in dating. You'll learn how to be cool enough to get women interested before the date, start conversations without overthinking them, and show a woman you're interested in a way she'll actually respond to.</p></details>
-        <details><summary>I don't live in San Diego. Can I still work with you?</summary><p>Yes. I'm based in San Diego, but I work with clients all over the world. The Weekend and the Prodigy Program must be done in person.</p></details>
-        <details><summary>Why is the 90-Day $4,997 now and $9,997 later?</summary><p>I'm taking my next three one-on-one clients at $4,997 in exchange for honest feedback and a testimonial if you get results. Once those three spots are gone, the price goes to $9,997.</p></details>
-        <details><summary>Do you guarantee results?</summary><p>No honest coach can promise you a girlfriend by a certain date. What I can promise is that nobody out there is more invested in YOUR success than me, and nobody will try harder or do more to help you win.</p></details>
-        <details><summary>Is this confidential?</summary><p>Completely. Nobody hears your name or your story from me, and you never appear on camera unless you ask to.</p></details>
+        <details><summary>What Is The $27 Audit?</summary><p>A step-by-step check of the 12 links in your dating life. You rate yourself on each one, it finds your weakest link, and it gives you the plan to fix it: what to do, what to buy, where to go and what to say. Every program starts with it.</p></details>
+        <details><summary>Is This Pickup-Artist Stuff?</summary><p>No. I don't believe in PUA tactics. This is efficient game that gets you RESULTS for minimal effort, the highest ROI you can get in dating. You'll learn how to be cool enough to get women interested before the date, start conversations without overthinking them, and show a woman you're interested in a way she'll actually respond to.</p></details>
+        <details><summary>I Don't Live In San Diego. Can I Still Work With You?</summary><p>Yes. I'm based in San Diego, but I work with clients all over the world. The audit, the Mastermind and the 90-Day all work from anywhere. Shopping trips and Date Drop-Ins are for clients in San Diego, and the 1-Year and Live-In programs are done in person.</p></details>
+        <details><summary>Why Is The 90-Day $4,997 Now And $9,997 Later?</summary><p>I'm taking my next three one-on-one clients at $4,997 in exchange for honest feedback and a testimonial if you get results. Once those three spots are gone, the price goes to $9,997.</p></details>
+        <details><summary>Do You Guarantee Results?</summary><p>In writing. The Mastermind is cancel anytime. On the 90-Day, if you don't love our first call, you get a full refund, and if you do the work and don't hit your goal, I coach you another 90 days free. On the 6-Month and up, I coach you free until you hit your goal. We write that goal down together on day one.</p></details>
+        <details><summary>Is This Confidential?</summary><p>Completely. Nobody hears your name or your story from me, and you never appear on camera unless you ask to.</p></details>
       </div>
-        <figure class="ph color"><img src="boat.jpg" alt="Mac with friends on a boat" loading="lazy" width="727" height="1032"><figcaption>Saturday on the water</figcaption></figure>
+        <figure class="ph color"><img src="boat.jpg" alt="Mac with friends on a boat" loading="lazy" width="727" height="1032"><figcaption>Saturday On The Water</figcaption></figure>
       </div>
     </div>
   </section>
 
-  <!-- APPLY -->
+  <!-- START (the one next step) -->
   <section class="sec" id="apply" aria-labelledby="apply-h">
     <div class="wrap apply">
       <div class="apply-copy">
-        <p class="kicker">Apply</p>
-        <h2 id="apply-h" class="caps">Three things. <span class="it">One paragraph each.</span></h2>
-        <p>Your age, what your dating life actually looks like right now, and what you want it to look like a year from now. I read every one, and I only respond to the ones I'd take.</p>
+        <p class="kicker">Your Next Step</p>
+        <h2 id="apply-h" class="caps">Start With The Audit. <span class="it">$27. 15 Minutes.</span></h2>
+        <p>Find the one link that's holding your dating life back and get the plan to fix it tonight. When you're done, book a free call and we'll go over your results together.</p>
+        <div class="hero-cta" style="margin-top:6px">
+          <a class="btn btn-solid" href="https://audit.legendarydatingsd.com">Find My Weakest Link · $27 <span class="arrow">&rarr;</span></a>
+          <a class="btn btn-line" href="https://cal.com/maclegend/free-call" rel="noopener">Book A Free Call</a>
+        </div>
         <div class="textline">
-          <p class="kicker">Rather text?</p>
+          <p class="kicker">Rather Text?</p>
           <a class="num" href="sms:+16196652011">(619) 665-2011</a>
         </div>
       </div>
-      <div>
-        <form class="card" id="applyForm" novalidate>
-          <div class="row2">
-            <div class="field"><label for="f-name">First name</label><input id="f-name" name="name" autocomplete="given-name" required></div>
-            <div class="field"><label for="f-age">Age</label><input id="f-age" name="age" inputmode="numeric" required></div>
-          </div>
-          <div class="row2">
-            <div class="field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required></div>
-            <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
-          </div>
-          <div class="row2">
-            <div class="field"><label for="f-city">City</label><input id="f-city" name="city" autocomplete="address-level2" required></div>
-            <div class="field">
-              <label for="f-tier">Interested in</label>
-              <select id="f-tier" name="tier">
-                <option>Not sure yet</option>
-                <option>Private Group Chat</option>
-                <option>The Weekend</option>
-                <option>90-Day One-on-One</option>
-                <option>Prodigy Program</option>
-              </select>
-            </div>
-          </div>
-          <div class="field"><label for="f-now">What your dating life looks like right now</label><textarea id="f-now" name="now" placeholder="Be honest. Nobody reads this but me."></textarea></div>
-          <div class="field"><label for="f-year">What you want it to look like a year from now</label><textarea id="f-year" name="year"></textarea></div>
-          <div aria-hidden="true" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden"><label>Leave this empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
-          <p class="error" id="formError" hidden>Fill in your name, age, phone, email and city.</p>
-          <button class="btn btn-solid" type="submit" id="submitBtn">Send application <span class="arrow">&rarr;</span></button>
-          <p class="form-note">Private. Only used to contact you about coaching. See our <a href="privacy.html">privacy policy</a>.</p>
-        </form>
-        <div class="done" id="applyDone" hidden>
-          <p class="kicker">Received</p>
-          <h3>Good move, <span id="doneName">man</span>.</h3>
-          <p>If you're a fit, I'll text you within a day to set up a call.</p>
-          <a class="btn btn-solid" id="bookLink" href="#apply" target="_blank" rel="noopener" style="justify-self:start">Book a time now</a>
-        </div>
-      </div>
+      <figure class="ph color" style="aspect-ratio:4/5"><img src="view.jpg" alt="Downtown San Diego at night from Mac's high-rise" loading="lazy" style="object-position:50% 80%"><figcaption>The View From My Place, East Village</figcaption></figure>
     </div>
   </section>
 </main>
@@ -638,68 +626,6 @@ footer .row { display: flex; flex-wrap: wrap; justify-content: space-between; ga
     </div>
   </div>
 </footer>
-
-<script>
-  // Fill these in when the site goes live on your own domain.
-  const CONFIG = {
-    BOOKING_URL: "",    // e.g. your Calendly link
-    FORM_ENDPOINT: "https://formspree.io/f/xvkkdqbz"
-  };
-  const loadedAt = Date.now();
-
-  const form = document.getElementById("applyForm");
-  const done = document.getElementById("applyDone");
-  const err = document.getElementById("formError");
-  const book = document.getElementById("bookLink");
-  const tierSelect = document.getElementById("f-tier");
-
-  if (CONFIG.BOOKING_URL) { book.href = CONFIG.BOOKING_URL; } else { book.hidden = true; }
-
-  document.querySelectorAll("[data-tier]").forEach((el) => {
-    el.addEventListener("click", () => { tierSelect.value = el.dataset.tier; });
-  });
-
-  form.addEventListener("submit", async (e) => {
-    e.preventDefault();
-    const data = Object.fromEntries(new FormData(form).entries());
-    const required = ["name", "age", "phone", "email", "city"];
-    const missing = required.filter((k) => !String(data[k] || "").trim());
-    err.textContent = "Fill in your name, age, phone, email and city.";
-    err.hidden = missing.length === 0;
-    if (missing.length) { document.getElementById("f-" + missing[0]).focus(); return; }
-    // Spam check: bots fill the hidden field or submit within seconds. Show success, send nothing.
-    if (String(data._gotcha || "").trim() || Date.now() - loadedAt < 3000) {
-      form.hidden = true;
-      done.hidden = false;
-      return;
-    }
-    const btn = document.getElementById("submitBtn");
-    const btnHtml = btn.innerHTML;
-    btn.disabled = true;
-    btn.textContent = "Sending...";
-    data._subject = "New application: " + String(data.name).trim() + ", " + String(data.age).trim() + " (" + data.tier + ")";
-    let ok = false;
-    try {
-      const res = await fetch(CONFIG.FORM_ENDPOINT, {
-        method: "POST",
-        headers: { "Content-Type": "application/json", "Accept": "application/json" },
-        body: JSON.stringify(data)
-      });
-      ok = res.ok;
-    } catch (_) { ok = false; }
-    btn.disabled = false;
-    btn.innerHTML = btnHtml;
-    if (!ok) {
-      err.textContent = "Something went wrong sending your application. Please try again, or text me at the number on this page.";
-      err.hidden = false;
-      return;
-    }
-    document.getElementById("doneName").textContent = String(data.name).trim().split(" ")[0];
-    form.hidden = true;
-    done.hidden = false;
-    done.scrollIntoView({ behavior: "smooth", block: "center" });
-  });
-</script>
 
 </body>
 </html>
